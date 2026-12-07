@@ -65,7 +65,7 @@
   }
   .lem-bar{ display:flex; align-items:center; gap:6px; padding:18px 22px; background:var(--le-surface); border-bottom:1px solid var(--le-line); }
   .lem-bar span.dot{ width:8px; height:8px; border-radius:50%; background:var(--le-line-strong); }
-  .lem-bar-word{ margin-left:10px; font-weight:700; font-size:20px; letter-spacing:-.01em; background:var(--le-gradient); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .lem-bar-logo{ display:block; margin-left:10px; height:24px; width:auto; }
   .lem-bar-tag{ margin-left:auto; font-family:var(--le-font-mono); font-weight:500; font-size:10.5px; color:var(--le-ink-faint); letter-spacing:.03em; }
 
   .lem-stage{ position:relative; padding:12px 30px 0; }
@@ -110,7 +110,7 @@
   @media (max-width:680px){
     .lem-window-wrap{ width:94%; margin:16px auto 56px; }
     .lem-bar{ padding:14px 16px; flex-wrap:wrap; row-gap:4px; }
-    .lem-bar-word{ font-size:17px; }
+    .lem-bar-logo{ height:20px; }
     .lem-bar-tag{ font-size:9.5px; }
     .lem-stage{ padding:14px 16px 0; }
 
@@ -211,7 +211,7 @@
       <div class="lem-window fade-in-up">
         <div class="lem-bar">
           <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-          <div class="lem-bar-word">Antfill</div>
+          <img class="lem-bar-logo" src="assets/img/antfill/antfill-lockup.svg" alt="Antfill" width="93" height="24">
           <div class="lem-bar-tag" id="lemTag">01 / 03 · Field mapping</div>
         </div>
 
